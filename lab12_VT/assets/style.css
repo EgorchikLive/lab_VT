@@ -1,0 +1,104 @@
+:root {
+    --ink: #183153;
+    --accent: #c58b42;
+    --paper: #fffdf8;
+    --line: #dce4ec;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--ink);
+    background: linear-gradient(135deg, #edf4f8, #fbf7ef);
+}
+
+.container {
+    width: min(680px, calc(100% - 32px));
+    margin: 48px auto 24px;
+    padding: 36px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 18px 50px rgba(24, 49, 83, 0.12);
+}
+
+h1, h2 { margin-top: 0; }
+h1 { color: #9a682c; }
+h2 { font-size: 1.15rem; font-weight: normal; }
+
+form { display: grid; gap: 16px; }
+label { display: grid; gap: 7px; font-weight: bold; }
+
+input, select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #bcc8d4;
+    border-radius: 8px;
+    background: white;
+    color: var(--ink);
+    font: 16px Arial, sans-serif;
+}
+
+input:focus, select:focus {
+    outline: 2px solid rgba(197, 139, 66, 0.28);
+    border-color: var(--accent);
+}
+
+button {
+    justify-self: start;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--ink);
+    color: white;
+    font: bold 16px Arial, sans-serif;
+    cursor: pointer;
+}
+
+button:hover { background: #2b4d76; }
+
+.errors {
+    margin-bottom: 20px;
+    padding: 12px 16px;
+    border-left: 4px solid #b33;
+    background: #fff1f0;
+}
+
+.booking-summary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 20px;
+    margin: 24px 0;
+}
+
+.booking-summary p {
+    margin: 8px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+}
+
+.back-link {
+    color: var(--ink);
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+}
+
+.success-card { text-align: center; padding: 20px 0; }
+.success-card h1 { color: #36744a; }
+.success-note { color: #36744a; font-weight: bold; }
+.warning { padding: 12px; background: #fff4d9; color: #805400; }
+
+footer {
+    text-align: center;
+    color: #6a7785;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+@media (max-width: 560px) {
+    .container { margin-top: 20px; padding: 24px 20px; }
+    .booking-summary { grid-template-columns: 1fr; }
+}
